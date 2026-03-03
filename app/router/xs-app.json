@@ -1,0 +1,12 @@
+{
+  "authenticationMethod": "none",
+  "routes": [
+        {
+      "source": "^/odata/(.*)$",
+      "target": "/odata/$1",
+      "destination": "s4hdestination",
+      "authenticationType": "xsuaa",
+      "csrfProtection": false
+    }
+  ]
+}
